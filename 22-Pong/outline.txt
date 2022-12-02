@@ -1,0 +1,8 @@
+[x] Create the screen
+[x] Create and move a paddle
+[x] Create another paddle
+[x] Create the ball and make it move
+[x] Detect collision with wall and bounce
+[x] Detect collision with paddles
+[x] Detect when paddle misses
+[x] Keep score
